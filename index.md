@@ -18,7 +18,7 @@ datasets for training them.
 
 ## How to recognise it
 
-- User-Agent: `pircrawl/0.1 (+pirwebcrawl@berkeley.edu)`
+- User-Agent: `pircrawl/0.1 (+https://swlee.me/pircrawl/)`
 - Its requests come from Google Cloud addresses in the `us-central1`
   region (Iowa, USA).
 - An earlier crawl, in December 2026, used the name `stylecrawl-pilot/0.1`.
