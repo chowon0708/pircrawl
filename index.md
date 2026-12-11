@@ -13,12 +13,16 @@ information retrieval (PIR), a technique that lets someone fetch a web page
 without the server learning which page was asked for. The crawl provides
 the pages that the system serves in our experiments.
 
+For these experiments we collect a snapshot of public web pages, about
+50 TB in compressed form. If you do not want your site in it, see
+"Exclusion and deletion" below: we remove it on request.
+
 The pages are not used to train machine-learning models, and not to build
 datasets for training them.
 
 ## How to recognise it
 
-- User-Agent: `pircrawl/0.1 (+https://swlee.me/pircrawl/)`
+- User-Agent: `pircrawl/0.1 (+https://swlee.me/pircrawl/; pirwebcrawl@berkeley.edu)`
 - Its requests come from Google Cloud addresses in the `us-central1`
   region (Iowa, USA).
 - An earlier crawl, in December 2026, used the name `stylecrawl-pilot/0.1`.
