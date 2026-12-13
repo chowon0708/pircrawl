@@ -23,8 +23,43 @@ datasets for training them.
 ## How to recognise it
 
 - User-Agent: `pircrawl/0.1 (+https://swlee.me/pircrawl/; pirwebcrawl@berkeley.edu)`
-- Its requests come from Google Cloud addresses in the `us-central1`
-  region (Iowa, USA).
+- Its requests come only from the Google Cloud addresses below
+  (`us-central1`, Iowa, USA). A request with this User-Agent from any other
+  address is not ours. The same list, one address a line, is at
+  [ips.txt](ips.txt). When a machine of the crawl starts again with a new
+  address, the address is added here within minutes. The addresses are ours
+  only while a crawl runs: the current one began on 2026-12-13 and ends
+  about 2026-12-18.
+
+<!-- addresses: written by update-ips.sh -->
+```
+35.206.87.178
+35.206.97.182
+35.208.1.49
+35.208.13.152
+35.208.61.48
+35.208.62.184
+35.208.85.22
+35.208.88.64
+35.208.102.155
+35.208.135.230
+35.208.170.114
+35.208.194.229
+35.208.211.17
+35.208.225.17
+35.209.35.91
+35.209.59.196
+35.209.112.71
+35.209.122.166
+35.209.129.155
+35.209.131.214
+35.209.167.8
+35.209.174.237
+35.209.184.92
+35.209.201.200
+35.209.242.52
+```
+<!-- /addresses -->
 - An earlier crawl, in December 2026, used the name `stylecrawl-pilot/0.1`.
 
 ## What it takes
